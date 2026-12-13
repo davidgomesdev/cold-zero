@@ -263,7 +263,7 @@ impl Default for AcState {
             daikin: Daikin::default(),
             presets: Presets::load(),
             view: View::Settings,
-            field: Field::Mode,
+            field: Field::Preset,
             menu: None,
             repeating: false,
         }
